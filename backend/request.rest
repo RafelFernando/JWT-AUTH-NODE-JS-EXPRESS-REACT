@@ -1,0 +1,28 @@
+GET http://localhost:5000/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsIm5hbWUiOiJSYWZlbCBGZXJuYW5kbyIsImVtYWlsIjoicmFmZWxAZ21haWwuY29tIiwiaWF0IjoxNzY1MTYyMTM5LCJleHAiOjE3NjUxNjIxNTR9.Hri7Gc25NKkUYAKPfxJ1s63jeYiuHPDqQiSXviH0RbU
+
+###
+POST http://localhost:5000/users
+Content-Type: application/json
+
+{
+    "name": "Enda Afiandika",
+    "email": "rafel@gmail.com",
+    "password": "123456",
+    "confPassword": "123456"
+}
+
+###
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{
+    "email": "rafel@gmail.com",
+    "password": "123456"
+}
+
+###
+GET http://localhost:5000/token
+
+###
+DELETE http://localhost:5000/logout
